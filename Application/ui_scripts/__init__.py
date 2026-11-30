@@ -8,6 +8,7 @@ from .dialogs import (
     open_rename_playlist_dialog,
     open_report_dialog,
 )
+from .mini_player import MiniPlayerMixin  # <-- добавить эту строку
 from .player import AudioPlayer, PlayerPanel
 from .playlists import AppStorage
 from .theme import (

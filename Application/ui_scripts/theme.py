@@ -476,7 +476,7 @@ class AudioVisualizerWidget(tk.Label):
         for i in range(self.bars_count):
             target = self.target_levels[i] if self.is_playing else 0.06
             cur = self.levels[i]
-            speed = 0.55 if target > cur else 0.25
+            speed = 0.95 if target > cur else 0.45
             nxt = cur + (target - cur) * speed
             if abs(nxt - cur) > 0.004:
                 self.levels[i] = nxt
