@@ -14,7 +14,6 @@ from ui_scripts import (
     BG_MAIN,
     BG_PANEL,
     BORDER_COLOR,
-    DOWNLOAD_POLL_MS,
     GENRE_PLACEHOLDER,
     MiniPlayerMixin,
     PlaybackHighlightMixin,
