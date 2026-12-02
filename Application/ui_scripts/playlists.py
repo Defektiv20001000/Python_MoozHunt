@@ -270,6 +270,11 @@ def _download_file(url, target_base):
         "quiet": True,
         "no_warnings": True,
         "socket_timeout": DOWNLOAD_TIMEOUT,
+        "extractor_args": {
+            "youtube": {
+                "player_client": ["android", "tv", "web"]
+            }
+        },
     }
     if any(os.path.isfile(os.path.join(PROJECT_ROOT, n)) for n in ("ffmpeg.exe", "ffmpeg")):
         options["ffmpeg_location"] = PROJECT_ROOT

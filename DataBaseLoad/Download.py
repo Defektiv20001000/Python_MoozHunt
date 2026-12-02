@@ -62,9 +62,18 @@ def download_random_song(count=1, output_dir=None):
         "ignoreerrors": True,
         "quiet": True,
         "no_warnings": True,
+        "extractor_args": {
+            "youtube": {
+                "player_client": ["android", "tv", "web"]
+            }
+        },
     }
     if ffmpeg_dir:
         ydl_opts["ffmpeg_location"] = ffmpeg_dir
+
+    cookies_path = os.path.join(BASE_DIR, "cookies.txt")
+    if os.path.isfile(cookies_path):
+        ydl_opts["cookiefile"] = cookies_path
 
     try:
         with yt_dlp.YoutubeDL(ydl_opts) as ydl:
