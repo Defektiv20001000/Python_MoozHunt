@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Applicatin\logo.png" alt="MoozHunt Logo" width="120"/>
+  <img src="Application/logo.png" alt="MoozHunt Logo" width="120"/>
 </p>
 
 <h1 align="center">MoozHunt 🎵</h1>
